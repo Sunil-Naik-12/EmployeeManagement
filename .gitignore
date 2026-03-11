@@ -1,0 +1,18 @@
+# Node
+node_modules/
+npm-debug.log
+
+# React Native
+.expo/
+dist/
+build/
+
+# .NET
+bin/
+obj/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
